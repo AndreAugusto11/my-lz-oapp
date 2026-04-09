@@ -107,6 +107,8 @@ npx hardhat lz:deploy
 
 The local Hardhat network is now also available in the deploy prompt. It is configured as a LayerZero sandbox network, so you can deploy and test locally without selecting a live chain.
 
+To deploy specifically to Telos EVM testnet, set `RPC_URL_TELOS_TESTNET` if needed, then select `telos-testnet` in the deploy prompt or pass it directly with `--networks telos-testnet`.
+
 More information about available CLI arguments can be found using the `--help` flag:
 
 ```bash

@@ -53,6 +53,7 @@ const deploy: DeployFunction = async (hre) => {
     })
 
     console.log(`Deployed contract: ${contractName}, network: ${hre.network.name}, address: ${address}`)
+    console.log(`EndpointV2 address: ${endpointV2Deployment.address} for network ${hre.network.name}`)
 }
 
 deploy.tags = [contractName]

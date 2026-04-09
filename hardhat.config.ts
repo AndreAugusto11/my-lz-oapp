@@ -65,6 +65,11 @@ const config: HardhatUserConfig = {
             url: process.env.RPC_URL_BASE_SEPOLIA || 'https://base-sepolia.gateway.tenderly.co',
             accounts,
         },
+        'telos-testnet': {
+            eid: EndpointId.TELOS_V2_TESTNET,
+            url: process.env.RPC_URL_TELOS_TESTNET || 'https://rpc.testnet.telos.net',
+            accounts,
+        },
         hardhat: {
             // Hardhat's network type is intentionally kept local-only by the LayerZero type extensions,
             // so we use a narrow cast here to expose the local deployment target at runtime.
